@@ -1,0 +1,51 @@
+.about {
+  padding: 80px 8%;
+}
+
+.about h2 {
+  font-size: 40px;
+  margin-bottom: 25px;
+}
+
+.about p {
+  color: #cbd5e1;
+  line-height: 1.8;
+  margin-bottom: 20px;
+  max-width: 900px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+.icon {
+  font-size: 40px;
+  color: #38bdf8;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 30px;
+  color: white;
+}
+
+.card p {
+  color: #94a3b8;
+}
