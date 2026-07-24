@@ -1,3 +1,4 @@
+import { FaDownload } from "react-icons/fa";
 import { Link } from "react-scroll";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 import "./Navbar.css";
@@ -5,7 +6,7 @@ import "./Navbar.css";
 function Navbar() {
   return (
     <nav className="navbar">
-      <div className="logo">DIVYANJALI</div>
+      <div className="logo">T.DIVYANJALI</div>
 
       <ul className="nav-links">
         <li>
@@ -19,8 +20,8 @@ function Navbar() {
           </Link>
         </li>
         <li>
-          <Link to="experience" smooth={true} duration={500}>
-            Experience
+          <Link to="skills" smooth={true} duration={500}>
+            Skills
           </Link>
         </li>
         <li>
@@ -29,8 +30,18 @@ function Navbar() {
           </Link>
         </li>
         <li>
-          <Link to="skills" smooth={true} duration={500}>
-            Skills
+          <Link to="education" smooth={true} duration={500}>
+            Education
+          </Link>
+        </li>
+        <li>
+          <Link to="certifications" smooth={true} duration={500}>
+            Certifications
+          </Link>
+        </li>
+        <li>
+          <Link to="experience" smooth={true} duration={500}>
+            Experience
           </Link>
         </li>
         <li>
@@ -40,15 +51,10 @@ function Navbar() {
         </li>
       </ul>
 
-      <div className="social-icons">
-        <a href="https://github.com/" target="_blank" rel="noreferrer">
-          <FaGithub />
-        </a>
-
-        <a href="https://linkedin.com/" target="_blank" rel="noreferrer">
-          <FaLinkedin />
-        </a>
-      </div>
+      <a href="/anjuu_resume.pdf" download className="resume-btn">
+        <FaDownload className="download-icon" />
+        Download Resume
+      </a>
     </nav>
   );
 }

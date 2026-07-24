@@ -5,7 +5,34 @@ html {
 }
 
 body {
-  background: #0f172a;
+  margin: 0;
+  padding: 0;
+  background: #070b1a;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.App {
+  background: #070b1a;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  padding: 0;
   color: white;
   font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+
+  background: radial-gradient(
+    circle at top,
+    #101b42 0%,
+    #070b1a 40%,
+    #040816 100%
+  );
+}
+
+section {
+  background: transparent;
 }

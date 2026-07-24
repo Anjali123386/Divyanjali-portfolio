@@ -1,7 +1,6 @@
-import profile from "../assets/profile.jpg";
 import { motion } from "framer-motion";
 import { Typewriter } from "react-simple-typewriter";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaPhoneAlt } from "react-icons/fa";
 import "./Hero.css";
 
 function Hero() {
@@ -13,9 +12,9 @@ function Hero() {
         animate={{ x: 0, opacity: 1 }}
         transition={{ duration: 1 }}
       >
-        <h3>Hello, I'm</h3>
+        <p className="hero-tag">👋 Hello, I'm</p>
 
-        <h1>Thulluru Divyanjali</h1>
+        <h1>THULLURU DIVYANJALI</h1>
 
         <h2>
           <Typewriter
@@ -34,48 +33,49 @@ function Hero() {
           />
         </h2>
 
-        <p>
-          Passionate about building modern web applications and solving
-          real-world problems using technology. I enjoy learning new
-          technologies and creating responsive websites.
+        <p className="hero-description">
+          Passionate Full Stack Web Developer and Python Programmer. I enjoy
+          building responsive web applications and solving real-world problems
+          through technology.
         </p>
 
         <div className="hero-buttons">
-          <a href="/anjuu_resume.pdf" download>
-            <button className="btn-primary">Download Resume</button>
+          <a href="#projects" className="primary-btn">
+            View My Work
           </a>
 
-          <a href="#contact">
-            <button className="btn-secondary">Contact Me</button>
+          <a href="#contact" className="secondary-btn">
+            Contact Me
           </a>
         </div>
 
         <div className="social-links">
           <a
-            href="https://github.com/YOUR_GITHUB"
+            href="https://github.com/Anjali123386"
             target="_blank"
             rel="noreferrer"
+            title="GitHub"
           >
             <FaGithub />
           </a>
 
           <a
-            href="https://linkedin.com/in/YOUR_LINKEDIN"
+            href="https://www.linkedin.com/in/thulluru-divyanjali-27407b37a"
             target="_blank"
             rel="noreferrer"
+            title="LinkedIn"
           >
             <FaLinkedin />
           </a>
-        </div>
-      </motion.div>
 
-      <motion.div
-        className="hero-right"
-        initial={{ x: 100, opacity: 0 }}
-        animate={{ x: 0, opacity: 1 }}
-        transition={{ duration: 1 }}
-      >
-        <img src={profile} alt="Thulluru Divyanjali" />
+          <a href="mailto:tdivyanjali291@gmail.com" title="Email">
+            <FaEnvelope />
+          </a>
+
+          <a href="tel:+919490812024" title="Phone">
+            <FaPhoneAlt />
+          </a>
+        </div>
       </motion.div>
     </section>
   );

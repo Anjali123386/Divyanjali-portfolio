@@ -10,7 +10,7 @@ import "./Contact.css";
 
 function Contact() {
   return (
-    <section className="contact" id="contact">
+    <section id="contact" className="contact">
       <motion.h2
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
