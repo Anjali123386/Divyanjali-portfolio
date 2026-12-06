@@ -19,5 +19,5 @@ If you are developing a production application, we recommend using TypeScript wi
 - **Organization:** Codtech IT Solutions Pvt. Ltd.
 - **Internship Domain:** Python Programming
 - **Internship ID:** CIS588
-- **Project Name:** Automated File Organizer
+- **Project Name:** Portfolio Website(DJANGO)
 - **Project Type:** Internship Project
